@@ -32,3 +32,40 @@
      </tr>
 </tbody>
      </table>
+
+     <!DOCTYPE html> 
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AULA 8</title>
+    </head>
+    <body>
+        <!-- COLSPAN- Mesclar Colunas -->
+        <!-- Rowspan - Mesclar linha -->
+       <table border="1">
+       <thead> 
+       <tr>
+        <th>Produto</th>
+        <th colspan="2">Detalhes</th>
+       </tr>
+     </table>
+       <tbody>
+        <tr>
+            <td>Notebook</td>
+            <td>R$ 3.000,00</td>
+            <td>Em estoque</td>
+        </tr>
+        <tr>
+            <td rospan="2">Celular</td>
+            <td>R$ 2.000,00</td>
+            <td>Vendido</td>
+        </tr>
+        <tr>
+            <td>R$ 1.800,00</td>
+            <td>Em estoque</td>
+        </tr>
+       </tbody>
+
+
+
